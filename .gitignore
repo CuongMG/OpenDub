@@ -1,0 +1,11 @@
+# Environment variables — NEVER commit these
+.env
+
+.opendub_work/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/ 
